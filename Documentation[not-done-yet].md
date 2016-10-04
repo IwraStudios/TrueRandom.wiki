@@ -1,12 +1,12 @@
 # Documentation
 #### Contents:
 * Random Generator
-  1. [GetRandomBytes(uint)](#GetRandomBytes)
-  2. [GetRandomString(uint, Encoding)](#GetRandomString)
+  1. [GetRandomBytes(uint) -> byte[]](#GetRandomBytes)
+  2. [GetRandomString(uint, Encoding) -> string](#GetRandomString)
 * Random Utils
-  1. Combinebytes(byte[][]);
-  2. ByteArrayToInt(byte[4]);
-  3. ByteArrayToHex(byte[];
+  1. [Combinebytes(byte[][]) -> byte[]](#Combinebytes)
+  2. [ByteArrayToInt(byte[4]) -> int](#ByteArrayToInt)
+  3. [ByteArrayToHex(byte[]) -> string](#ByteArrayToHex)
   4. ByteArrayToString(byte[]);
   5. InefficientRandomInt(int.MinValue, int.MaxValue);
   6. EfficientRandomInt(int.MinValue, int.MaxValue);
@@ -35,6 +35,39 @@
 **Info**
 * Supported Encodings(by default): UTF-8, Unicode(UTF-16, LittleEndian/BigEndian)
 * Uses "GetRandomBytes" and converts it to the selected Encoding
+
+## Random Utils
+### <a name="Combinebytes"></a> byte[] Combinebyte(byte[][])
+**Output(s):** 
+* byte array containing all values of the input
+
+**Argument(s):**
+* byte-array array or a 2-dimensional array
+
+**Info**
+* Mostly used internally
+
+### <a name="ByteArrayToInt"></a> int ByteArrayToInt(byte[4])
+**Output(s):** 
+* Int32 from 4 bytes
+
+**Argument(s):**
+* (as of writing) the function only accepts a byte-array containing 4 bytes
+
+**Info**
+* Used more as a demo than an actual function
+
+### <a name="ByteArrayToHex"></a> string ByteArrayToHex(byte[])
+**Output(s):** 
+* string using mask 0-9|a-f
+
+**Argument(s):**
+* byte array any length, string-length equals byte-array-length
+
+**Info**
+* Used in specific situations like color spaces
+* Not internally used, more as a demo
+
 
 
 
