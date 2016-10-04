@@ -8,5 +8,5 @@ Project gravity aims to make portable libraries that I/we wanted to make
 ## Contributing
 If you want to contribute fork the repository you want to contribute to and create a pull request when you're done. If you contribute regularly we will ask if you want to join the team
 ## Documentation
-At the moment of writing the documentation is being made, if your looking for it but it isn't please open an new issue!
+At the moment of writing, the documentation is being made, if your looking for it but it isn't there please open an new issue!
 
