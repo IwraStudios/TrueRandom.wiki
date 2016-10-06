@@ -1,4 +1,7 @@
 # Documentation
+
+### If you want more documentation on something please leave an issue at the [Github Issues](https://github.com/ProjectGravity/TrueRandom/issues) describing what you want documentation on.
+
 #### Contents:
 * [Random Generator](#RandomGenerator)
   1. [GetRandomBytes(uint) -> byte[]](#GetRandomBytes)
