@@ -1,19 +1,19 @@
 # Documentation
 #### Contents:
-* Random Generator
+* [Random Generator](#RandomGenerator)
   1. [GetRandomBytes(uint) -> byte[]](#GetRandomBytes)
   2. [GetRandomString(uint, Encoding) -> string](#GetRandomString)
-* Random Utils
+* [Random Utils](#RandomUtils)
   1. [Combinebytes(byte[][]) -> byte[]](#Combinebytes)
   2. [ByteArrayToInt(byte[4]) -> int](#ByteArrayToInt)
   3. [ByteArrayToHex(byte[]) -> string](#ByteArrayToHex)
   4. [ByteArrayToString(byte[]) -> string](#ByteArrayToString)
   5. [InefficientRandomInt(int, int) -> Task&lt;int&gt;](#InefficientRandomInt)
-  6. EfficientRandomInt(int.MinValue, int.MaxValue);
-* Random Constants
+  6. [EfficientRandomInt(int.MinValue, int.MaxValue) -> int](#EfficientRandomInt)
+* [Random Constants](#RandomConstants)
   1. None
 
-## Random Generator
+## <a name="RandomGenerator"></a> Random Generator
 ### <a name="GetRandomBytes"></a> byte[] GetRandomBytes(uint)
 **Output(s):** 
 * array of random bytes
@@ -36,7 +36,7 @@
 * Supported Encodings(by default): UTF-8, Unicode(UTF-16, LittleEndian/BigEndian)
 * Uses "GetRandomBytes" and converts it to the selected Encoding
 
-## Random Utils
+## <a name="RandomUtils"></a> Random Utils
 ### <a name="Combinebytes"></a> byte[] Combinebyte(byte[][])
 **Output(s):** 
 * byte array containing all values of the input
@@ -95,7 +95,19 @@
 * use `Task<int> {object_name}; {object_name}.result;
 * only use in single int's as it is inefficient and might not work out in a fast paced system
 
+### <a name="EfficientRandomInt"></a> int EfficientRandomInt(int = int.MinValue, int = int.MaxValue)
+**Output(s):** 
+* Int32 Random Int
 
+**Argument(s):**
+* int for Minimal value of the random int
+* int for Maximal value of the random int
+
+**Info**
+* at time of writing this function may not output a different number if you do it fast after each other 
+
+## <a name="RandomConstants"></a> Random Cosntants
+###Coming soon...
 
 
 
